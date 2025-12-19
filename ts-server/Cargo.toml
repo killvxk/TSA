@@ -1,0 +1,42 @@
+[package]
+name = "ts-server"
+version = "0.1.0"
+edition = "2024"
+authors = ["TimeStamp Responder Contributors"]
+description = "HTTP server for timestamp responses"
+license = "MIT"
+
+[lib]
+name = "ts_server"
+path = "src/main.rs"
+
+[dependencies]
+# 本地依赖
+ts-responder = { path = "../ts-responder" }
+
+# HTTP 服务器
+tokio = { workspace = true }
+axum = { workspace = true }
+tower = { workspace = true }
+tower-http = { workspace = true, features = ["trace"] }
+
+# 时间
+chrono = { workspace = true }
+
+# 配置
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+
+# 错误处理
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+# 日志
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[dev-dependencies]
+mockall = { workspace = true }
+der = { workspace = true }
+sha2 = { workspace = true }

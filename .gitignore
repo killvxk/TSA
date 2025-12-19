@@ -1,0 +1,63 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+docs/
+doc/
+*.crt
+*.bat
+*.reg
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test certificates (don't commit private keys!)
+*.key
+*.pfx
+*.p12
+
+# Logs
+*.log
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+tests/request_sha256.tsq
+tests/response_custom.tsr
+tests/response_sha256.tsr
+ts-responder/debug_attrs.der
+ts-responder/debug_signature_response.tsr
+ts-responder/debug_signer_info.der
+TSACertificates/EVRootCA1.crt
+ts-responder/test_response_sha256.tsr
+ts-responder/test_response_sha1.tsr
+ts-responder/debug_signer_info.der
+ts-responder/debug_signature_response.tsr
+tests/test_sha256.txt
+.claude/
+tests/nul
+debug_request.bin
+nul
+tests/test_signtool.ps1
+debug*.bin
+debug*.der
+tsa_cert.pem
+signature_value.bin

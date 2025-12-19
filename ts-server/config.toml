@@ -1,0 +1,28 @@
+# TimeStamp Server Configuration
+
+[server]
+# Host to bind to
+# Use "0.0.0.0" to listen on all interfaces
+# Use "127.0.0.1" for localhost only
+host = "127.0.0.1"
+
+# Port to listen on
+# Note: Ports below 1024 may require administrator/root privileges
+port = 80
+
+# SHA256 TSA Configuration (Recommended)
+[tsa.sha256]
+enabled = true
+cert_path = "../TSACertificates/SHA256/TSA.crt"
+key_path = "../TSACertificates/SHA256/TSA.key"
+
+# SHA1 TSA Configuration (Optional, for legacy compatibility)
+[tsa.sha1]
+enabled = true
+cert_path = "../TSACertificates/SHA1/TSA.crt"
+key_path = "../TSACertificates/SHA1/TSA.key"
+
+# Logging Configuration
+[logging]
+# Log level: trace, debug, info, warn, error
+level = "info"

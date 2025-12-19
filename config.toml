@@ -1,0 +1,18 @@
+# TimeStamp Server Configuration
+
+[server]
+host = "127.0.0.1"
+port = 80
+
+[tsa.sha1]
+enabled = true
+cert_path = "TSACertificates/SHA1/TSA.crt"
+key_path = "TSACertificates/SHA1/TSA.key"
+
+[tsa.sha256]
+enabled = true
+cert_path = "TSACertificates/SHA256/TSA.crt"
+key_path = "TSACertificates/SHA256/TSA.key"
+
+[logging]
+level = "info"
